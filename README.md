@@ -2,6 +2,10 @@
 
 **Stuck on a decision? Put it on trial.**
 
+<p align="center">
+  <img src="docs/demo.gif" alt="A live trial in the courtroom: evidence, opening statements, rebuttals, jury vote and the judge's verdict">
+</p>
+
 Ask one chatbot and you get one polite answer, usually the one you were hoping for.
 Agent Tribunal gives your dilemma a real trial instead: a prosecutor argues against it,
 a defender argues for it, a jury of three very different characters votes, and a judge
